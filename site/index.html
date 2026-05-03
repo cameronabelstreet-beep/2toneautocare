@@ -78,6 +78,8 @@
       --color-sage: #4A5240;
       --color-sage-text: #4A5240;
       --color-navy: #202946;
+      --color-cta:  #3D6EEE;
+      --color-cta-hover: #2a4db5;
 
       --text-display-xl: clamp(2.25rem, 7vw + 1rem, 5.25rem);
       --text-display-l: clamp(1.75rem, 4.5vw + 0.5rem, 3.75rem);
@@ -162,21 +164,21 @@
     .phone-link.on-dark { color: rgba(250, 250, 247, 0.75); }
     .phone-link.on-dark:hover { color: var(--color-base); }
 
-    /* Primary button — olive bg with cream text (kept from template) */
+    /* Primary button — brand blue */
     .btn-sage,
     .btn-olive {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       min-height: 44px;
-      background: var(--color-olive);
-      color: var(--color-base);
+      background: var(--color-cta);
+      color: #ffffff;
       padding: var(--space-3) var(--space-6);
       border-radius: 2px;
-      transition: filter 150ms var(--ease-out-quart), transform 150ms var(--ease-out-quart);
+      transition: background 150ms var(--ease-out-quart), transform 150ms var(--ease-out-quart);
     }
     .btn-sage:hover,
-    .btn-olive:hover { filter: brightness(1.08); }
+    .btn-olive:hover { background: var(--color-cta-hover); }
 
     .sec-standard { padding-block: var(--pad-sec-standard); padding-inline: var(--gutter); }
     .sec-tight { padding-block: var(--pad-sec-tight); padding-inline: var(--gutter); }
@@ -244,7 +246,12 @@
       width: 100%;
       height: 120%;
       object-fit: cover;
+      object-position: center;
       will-change: transform;
+    }
+    /* Mobile: shift the visible window toward the right of the source so the car body is in frame */
+    @media (max-width: 767.98px) {
+      .hero-bg img { object-position: 80% center; }
     }
     .hero-overlay {
       position: absolute;
@@ -350,9 +357,22 @@
         transform: translateY(30px);
         transition: opacity 0.5s ease-out, transform 0.5s ease-out;
       }
+      /* Image gets the same clip-path reveal that desktop scrubs through */
+      .service-block.mobile-reveal .service-image {
+        clip-path: inset(0 100% 0 0);
+        opacity: 0.3;
+        transition:
+          clip-path 0.9s var(--ease-out-quart) 0.12s,
+          opacity   0.7s var(--ease-out-quart) 0.12s;
+        will-change: clip-path, opacity;
+      }
       .service-block.mobile-reveal.is-visible {
         opacity: 1;
         transform: translateY(0);
+      }
+      .service-block.mobile-reveal.is-visible .service-image {
+        clip-path: inset(0 0% 0 0);
+        opacity: 1;
       }
     }
 
@@ -905,7 +925,7 @@
 
     .glass-submit {
       width: 100%;
-      background: var(--color-olive);
+      background: var(--color-cta);
       color: #ffffff;
       border: 0;
       border-radius: 10px;
@@ -915,11 +935,11 @@
       font-size: var(--text-body);
       letter-spacing: 0.02em;
       cursor: pointer;
-      transition: filter 150ms var(--ease-out-quart), transform 150ms var(--ease-out-quart);
+      transition: background 150ms var(--ease-out-quart), transform 150ms var(--ease-out-quart);
       margin-top: var(--space-4);
       min-height: 44px;
     }
-    .glass-submit:hover { filter: brightness(1.1); }
+    .glass-submit:hover { background: var(--color-cta-hover); }
     .glass-callback {
       text-align: center;
       display: inline-flex;
