@@ -1,0 +1,1966 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2 Tone Autocare &amp; Detailing — Premium Mobile Detailing, GTA</title>
+  <meta name="description" content="Premium mobile auto detailing across the Greater Toronto Area. Same dedicated technician, every visit. The standard your vehicle deserves.">
+  <meta name="theme-color" content="#FAFAF7">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="2 Tone Autocare & Detailing — Premium Mobile Detailing, GTA">
+  <meta property="og:description" content="Premium mobile auto detailing across the Greater Toronto Area. Same dedicated technician, every visit.">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:image" content="assets/images/hero%20section%20background%20image%20NEW.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&display=swap" rel="stylesheet">
+
+  <!-- Hero asset preload -->
+  <link rel="preload" as="image" href="assets/images/hero%20section%20background%20image%20NEW.jpg">
+  <link rel="preload" as="image" href="assets/images/logo.png">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+  <!-- GSAP + ScrollTrigger + Lenis (parallax) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+
+  <script id="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FAFAF7',
+            'cream-soft': '#F0ECE4',
+            anchor: '#2C2A25',
+            ink: '#3D3A35',
+            olive: '#4A5240',
+            tan: '#B5A898',
+            gold: '#C9A84C',
+            sage: '#4A5240',
+            'sage-text': '#4A5240',
+            navy: '#202946',
+          },
+          fontFamily: {
+            display: ['"EB Garamond"', 'Georgia', 'serif'],
+            body: ['Switzer', 'system-ui', 'sans-serif'],
+          },
+          borderRadius: {
+            DEFAULT: '0.125rem',
+            xs: '2px',
+            sm: '4px',
+            md: '6px',
+            lg: '8px',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --color-base: #FAFAF7;
+      --color-base-soft: #F0ECE4;
+      --color-anchor: #2C2A25;
+      --color-ink: #3D3A35;
+      --color-olive: #4A5240;
+      --color-tan: #B5A898;
+      --color-gold: #C9A84C;
+      --color-sage: #4A5240;
+      --color-sage-text: #4A5240;
+      --color-navy: #202946;
+
+      --text-display-xl: clamp(2.25rem, 7vw + 1rem, 5.25rem);
+      --text-display-l: clamp(1.75rem, 4.5vw + 0.5rem, 3.75rem);
+      --text-display-m: clamp(1.25rem, 1.5vw + 0.75rem, 1.625rem);
+      --text-stat: clamp(2.5rem, 5vw, 3.5rem);
+      --text-body: 1rem;
+      --text-body-sm: 0.875rem;
+      --text-label-hero: 0.625rem;
+      --text-label: 0.6875rem;
+      --text-action: 0.75rem;
+
+      --space-1: 0.25rem;
+      --space-2: 0.5rem;
+      --space-3: 0.75rem;
+      --space-4: 1rem;
+      --space-5: 1.25rem;
+      --space-6: 1.5rem;
+      --space-8: 2rem;
+      --space-10: 2.5rem;
+      --space-12: 3rem;
+      --space-16: 4rem;
+      --space-20: 5rem;
+      --space-24: 6rem;
+
+      --pad-sec-standard: clamp(3.5rem, 6vw + 1rem, 6.5rem);
+      --pad-sec-tight: clamp(2.25rem, 3.5vw + 0.5rem, 4rem);
+      --pad-sec-hero: clamp(4.5rem, 8vw + 1rem, 8rem);
+      --pad-sec-cta: clamp(4rem, 7vw + 1rem, 7rem);
+
+      --gutter: clamp(1.25rem, 4vw, 3rem);
+      --width-page: 72rem;
+      --width-prose: 48rem;
+
+      --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+      --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+    body {
+      font-family: 'Switzer', system-ui, -apple-system, sans-serif;
+      background-color: var(--color-base);
+      color: var(--color-ink);
+      font-size: var(--text-body);
+      line-height: 1.6;
+    }
+
+    .font-display { font-family: 'EB Garamond', Georgia, serif; }
+
+    .label-caps {
+      font-family: 'Switzer', sans-serif;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--color-olive);
+    }
+    .label-caps.on-dark { color: var(--color-base-soft); }
+    .label-caps-hero { font-size: var(--text-label-hero); letter-spacing: 0.4em; }
+    .label-caps-section { font-size: var(--text-label); letter-spacing: 0.22em; }
+
+    .display-xl { font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: var(--text-display-xl); line-height: 1.02; letter-spacing: -0.018em; }
+    .display-l { font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: var(--text-display-l); line-height: 1.05; letter-spacing: -0.018em; }
+    .display-m { font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: var(--text-display-m); line-height: 1.15; letter-spacing: -0.012em; }
+    .display-stat { font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: var(--text-stat); line-height: 1; }
+
+    .body-base { font-size: var(--text-body); line-height: 1.6; max-width: 65ch; }
+    .body-sm { font-size: var(--text-body-sm); line-height: 1.55; }
+
+    .action-text {
+      font-family: 'Switzer', sans-serif;
+      font-weight: 600;
+      font-size: var(--text-action);
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+
+    .phone-link {
+      font-family: 'Switzer', sans-serif;
+      font-size: var(--text-body-sm);
+      color: rgba(61, 58, 53, 0.7);
+      transition: color 200ms var(--ease-out-quart);
+    }
+    .phone-link:hover { color: var(--color-anchor); }
+    .phone-link.on-dark { color: rgba(250, 250, 247, 0.75); }
+    .phone-link.on-dark:hover { color: var(--color-base); }
+
+    /* Primary button — olive bg with cream text (kept from template) */
+    .btn-sage,
+    .btn-olive {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      background: var(--color-olive);
+      color: var(--color-base);
+      padding: var(--space-3) var(--space-6);
+      border-radius: 2px;
+      transition: filter 150ms var(--ease-out-quart), transform 150ms var(--ease-out-quart);
+    }
+    .btn-sage:hover,
+    .btn-olive:hover { filter: brightness(1.08); }
+
+    .sec-standard { padding-block: var(--pad-sec-standard); padding-inline: var(--gutter); }
+    .sec-tight { padding-block: var(--pad-sec-tight); padding-inline: var(--gutter); }
+    /* Hero is full-bleed — gutter moved to .hero-content so the bg image fills 100% width */
+    .sec-hero { padding-inline: 0; }
+    .sec-cta { padding-inline: var(--gutter); }
+    .sec-tinted { background: var(--color-base-soft); }
+    .sec-anchor { background: var(--color-anchor); color: var(--color-base); }
+    /* Footer override: navy instead of warm charcoal */
+    .sec-navy { background: var(--color-navy); color: var(--color-base); }
+
+    .container-page { max-width: var(--width-page); margin-inline: auto; }
+    .container-prose { max-width: var(--width-prose); }
+
+    :focus-visible {
+      outline: 2px solid var(--color-olive);
+      outline-offset: 2px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    /* === Nav state — transparent over hero, navy after 80px === */
+    #site-nav {
+      transition: background-color 0.3s ease, backdrop-filter 0.3s ease, -webkit-backdrop-filter 0.3s ease, border-color 0.3s ease;
+    }
+    #site-nav[data-state="transparent"] {
+      background: transparent;
+      border-bottom: 1px solid transparent;
+    }
+    #site-nav[data-state="opaque"] {
+      background: #202946;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    /* Nav text stays cream in both states */
+    #site-nav[data-state="opaque"] .nav-brand,
+    #site-nav[data-state="opaque"] .nav-link { color: var(--color-base); }
+    #site-nav[data-state="opaque"] .nav-link:hover { color: var(--color-base); opacity: 1; }
+    #site-nav[data-state="opaque"] .nav-phone { color: rgba(250, 250, 247, 0.75); }
+    #site-nav[data-state="opaque"] .nav-phone:hover { color: var(--color-base); }
+    #site-nav[data-state="opaque"] .nav-hamburger { color: var(--color-base); }
+
+    /* === Hero === */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      overflow: hidden;
+      display: flex;
+      align-items: end;
+      padding-block-end: clamp(3rem, 8vh, 7rem);
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+    }
+    .hero-bg img {
+      position: absolute;
+      inset: -10% 0;
+      width: 100%;
+      height: 120%;
+      object-fit: cover;
+      will-change: transform;
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(20, 22, 30, 0.42);
+      z-index: 1;
+    }
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(15, 18, 26, 0.6) 0%, rgba(15, 18, 26, 0.05) 50%, transparent 100%);
+      z-index: 1;
+    }
+    .hero-content { position: relative; z-index: 2; padding-inline: var(--gutter); }
+
+    .hero-animate {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    .hero-ready .hero-animate {
+      animation: hero-enter 0.8s var(--ease-out-quart) forwards;
+    }
+    .hero-ready .hero-animate.d-1 { animation-delay: 0.2s; }
+    .hero-ready .hero-animate.d-2 { animation-delay: 0.4s; }
+    .hero-ready .hero-animate.d-3 { animation-delay: 0.6s; }
+
+    @keyframes hero-enter {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* === Services parallax === */
+    .services-parallax { background: var(--color-base); padding-block: var(--pad-sec-standard); padding-inline: var(--gutter); }
+    .services-parallax .services-intro {
+      max-width: var(--width-page);
+      margin: 0 auto var(--space-12);
+    }
+
+    .service-block {
+      position: relative;
+      max-width: var(--width-page);
+      margin: 0 auto;
+      padding-block: clamp(3rem, 10vh, 7rem);
+    }
+    .service-block-inner {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-10);
+      align-items: center;
+    }
+    @media (min-width: 768px) {
+      .service-block { min-height: 80vh; display: flex; align-items: center; }
+      .service-block-inner {
+        grid-template-columns: 1fr 1fr;
+        gap: clamp(3rem, 8vw, 8rem);
+        width: 100%;
+      }
+      .service-block.reverse .service-block-inner > .service-text { order: 2; }
+      .service-block.reverse .service-block-inner > .service-image { order: 1; }
+    }
+
+    .service-text { position: relative; will-change: transform; }
+    .service-num {
+      display: block;
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 0.9rem;
+      color: var(--color-olive);
+      letter-spacing: 0.2em;
+      margin-bottom: var(--space-4);
+    }
+    .service-name {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-weight: 500;
+      font-size: clamp(2rem, 4vw + 0.5rem, 3.25rem);
+      line-height: 1.05;
+      color: var(--color-anchor);
+      margin-bottom: var(--space-5);
+      letter-spacing: -0.015em;
+    }
+    .service-desc {
+      font-size: var(--text-body);
+      line-height: 1.6;
+      color: rgba(61, 58, 53, 0.78);
+      max-width: 40ch;
+    }
+
+    .service-image {
+      position: relative;
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      border-radius: 4px;
+      will-change: transform, clip-path;
+    }
+    .service-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    @media (max-width: 767.98px) {
+      .service-block.mobile-reveal {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+      }
+      .service-block.mobile-reveal.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* === How It Works === */
+    .hiw-step {
+      display: grid;
+      grid-template-columns: 28px 1fr;
+      gap: var(--space-4);
+      padding-block: var(--space-6);
+      border-top: 1px solid rgba(181, 168, 152, 0.5);
+    }
+    .hiw-step:last-child { border-bottom: 1px solid rgba(181, 168, 152, 0.5); }
+    .hiw-step .step-num { font-family: 'EB Garamond', Georgia, serif; font-size: 1.125rem; color: var(--color-olive); padding-top: 4px; }
+
+    .hiw-step .step-img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-block: var(--space-3);
+      display: block;
+    }
+
+    @media (max-width: 767.98px) {
+      .hiw-step .step-img {
+        grid-column: 1 / -1;
+        width: 100%;
+        height: 250px;
+        aspect-ratio: auto;
+        object-fit: cover;
+        border-radius: 8px;
+        margin-top: var(--space-4);
+        margin-bottom: 0;
+      }
+    }
+
+    .hiw-step.reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.6s var(--ease-out-quart), transform 0.6s var(--ease-out-quart); }
+    .hiw-step.reveal.is-visible { opacity: 1; transform: translateY(0); }
+
+    @media (min-width: 1024px) {
+      .hiw-step {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-12);
+        align-items: center;
+        padding-block: var(--space-12);
+      }
+      .hiw-step .step-num { display: none; }
+      .hiw-step .step-img {
+        aspect-ratio: 4 / 5;
+        margin: 0;
+        grid-column: 1;
+        grid-row: 1;
+      }
+      .hiw-step .step-text { grid-column: 2; grid-row: 1; }
+      .hiw-step:nth-of-type(even) .step-img { grid-column: 2; }
+      .hiw-step:nth-of-type(even) .step-text { grid-column: 1; }
+      .hiw-step .step-num-desktop {
+        display: block;
+        font-family: 'EB Garamond', Georgia, serif;
+        font-size: 2rem;
+        color: var(--color-olive);
+        margin-bottom: var(--space-3);
+      }
+    }
+    .step-num-desktop { display: none; }
+
+    /* === Portfolio === */
+    .portfolio {
+      max-width: var(--width-page);
+      margin: 0 auto;
+    }
+    .portfolio-header { margin-bottom: var(--space-12); max-width: 560px; }
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+    }
+    @media (min-width: 768px) {
+      .portfolio-grid { grid-template-columns: repeat(3, 1fr); gap: var(--space-6); }
+    }
+    .portfolio-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+      aspect-ratio: 3 / 2;
+      background: var(--color-base-soft);
+      user-select: none;
+      -webkit-user-select: none;
+      touch-action: pan-y;
+    }
+    .portfolio-card .ba-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      pointer-events: none;
+      -webkit-user-drag: none;
+    }
+    .portfolio-card .ba-before-wrap {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      clip-path: polygon(0 0, 50% 0, 50% 100%, 0 100%);
+      will-change: clip-path;
+    }
+    .portfolio-card .ba-after { z-index: 1; }
+    .portfolio-card .ba-divider {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 0;
+      z-index: 3;
+      pointer-events: none;
+      will-change: left;
+    }
+    .portfolio-card .ba-divider::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: -1px;
+      width: 2px;
+      background: rgba(255, 255, 255, 0.9);
+      box-shadow: 0 0 12px rgba(0, 0, 0, 0.25);
+    }
+    .portfolio-card .ba-handle-btn {
+      position: absolute;
+      top: 50%;
+      left: 0;
+      transform: translate(-50%, -50%);
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      background: #4A5240;
+      color: #ffffff;
+      border: 2px solid #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0;
+      padding: 0;
+      pointer-events: auto;
+      cursor: ew-resize;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+      transition: transform 200ms var(--ease-out-quart);
+    }
+    .portfolio-card .ba-handle-btn:hover { transform: translate(-50%, -50%) scale(1.06); }
+    .portfolio-card .ba-handle-btn:active { transform: translate(-50%, -50%) scale(0.98); }
+    .portfolio-card .ba-handle-btn svg { display: block; }
+    .portfolio-card .ba-pill {
+      position: absolute;
+      top: var(--space-3);
+      z-index: 4;
+      padding: 4px 10px;
+      background: rgba(20, 18, 14, 0.55);
+      color: #ffffff;
+      font-family: 'Switzer', sans-serif;
+      font-weight: 600;
+      font-size: 0.625rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      border-radius: 999px;
+      pointer-events: none;
+      -webkit-backdrop-filter: blur(4px);
+      backdrop-filter: blur(4px);
+    }
+    .portfolio-card .ba-pill.before { left: var(--space-3); }
+    .portfolio-card .ba-pill.after { right: var(--space-3); }
+    .portfolio-label {
+      position: absolute;
+      bottom: var(--space-4);
+      left: var(--space-4);
+      z-index: 4;
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 14px;
+      background: rgba(250, 250, 247, 0.95);
+      color: var(--color-anchor);
+      font-family: 'Switzer', sans-serif;
+      font-weight: 600;
+      font-size: 0.6875rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      border-radius: 999px;
+      pointer-events: none;
+      -webkit-backdrop-filter: blur(6px);
+      backdrop-filter: blur(6px);
+    }
+    .portfolio-badge {
+      position: absolute;
+      bottom: var(--space-4);
+      right: var(--space-4);
+      z-index: 4;
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 12px;
+      background: var(--color-olive);
+      color: var(--color-base);
+      font-family: 'Switzer', sans-serif;
+      font-weight: 600;
+      font-size: 0.6875rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      border-radius: 999px;
+      pointer-events: none;
+    }
+
+    .portfolio-reveal { opacity: 0; transform: translateY(40px); transition: opacity 0.7s var(--ease-out-quart), transform 0.7s var(--ease-out-quart); }
+    .portfolio-reveal.is-visible { opacity: 1; transform: translateY(0); }
+
+    /* === Testimonials carousel === */
+    .testimonials-section { background: var(--color-base-soft); padding-block: var(--pad-sec-standard); padding-inline: var(--gutter); }
+    .testimonials-wrap { max-width: var(--width-page); margin: 0 auto; }
+    .testimonials-header { margin-bottom: var(--space-12); }
+
+    .carousel {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-8);
+    }
+    @media (min-width: 1024px) {
+      .carousel { grid-template-columns: 280px 1fr; gap: var(--space-16); align-items: center; }
+    }
+
+    .carousel-chips {
+      display: none;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+    @media (min-width: 1024px) {
+      .carousel-chips { display: flex; }
+    }
+    .carousel-chip {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: var(--space-4) var(--space-5);
+      background: transparent;
+      border: 1px solid rgba(181, 168, 152, 0.45);
+      border-radius: 999px;
+      text-align: left;
+      cursor: pointer;
+      font-family: inherit;
+      color: rgba(61, 58, 53, 0.7);
+      transition: all 300ms var(--ease-out-quart);
+    }
+    .carousel-chip:hover { border-color: var(--color-olive); color: var(--color-anchor); }
+    .carousel-chip.is-active {
+      background: var(--color-olive);
+      border-color: var(--color-olive);
+      color: var(--color-base);
+    }
+    .carousel-chip .chip-name {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 1.125rem;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+    }
+    .carousel-chip .chip-place {
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-top: 2px;
+      opacity: 0.8;
+    }
+
+    .carousel-stage {
+      position: relative;
+      min-height: 420px;
+      perspective: 1200px;
+    }
+    @media (min-width: 768px) {
+      .carousel-stage { min-height: 360px; }
+    }
+    .carousel-card {
+      position: absolute;
+      inset: 0;
+      background: var(--color-base);
+      border: 1px solid rgba(181, 168, 152, 0.4);
+      border-radius: 16px;
+      padding: clamp(1.75rem, 4vw + 0.5rem, 2.75rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      transition: transform 500ms var(--ease-out-quint), opacity 500ms var(--ease-out-quint);
+      transform-origin: center;
+      will-change: transform, opacity;
+      box-shadow: 0 10px 40px rgba(44, 42, 37, 0.06);
+    }
+    .carousel-card[data-status="active"] {
+      transform: translateX(0) scale(1) rotate(0deg);
+      opacity: 1;
+      z-index: 20;
+      pointer-events: auto;
+    }
+    .carousel-card[data-status="prev"] {
+      transform: translateX(-60px) scale(0.88) rotate(-3deg);
+      opacity: 0.35;
+      z-index: 10;
+      pointer-events: none;
+    }
+    .carousel-card[data-status="next"] {
+      transform: translateX(60px) scale(0.88) rotate(3deg);
+      opacity: 0.35;
+      z-index: 10;
+      pointer-events: none;
+    }
+    .carousel-card[data-status="hidden"] {
+      opacity: 0;
+      transform: scale(0.7);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .carousel-stars {
+      display: inline-flex;
+      gap: 4px;
+      margin-bottom: var(--space-4);
+      color: var(--color-gold);
+      font-size: 1rem;
+      line-height: 1;
+    }
+    .carousel-stars > span { display: inline-block; }
+    .carousel-quote {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: clamp(1.05rem, 1.3vw + 0.75rem, 1.375rem);
+      line-height: 1.45;
+      color: var(--color-anchor);
+      margin: 0 0 var(--space-6);
+    }
+    .carousel-person {
+      display: flex;
+      align-items: center;
+      gap: var(--space-4);
+    }
+    .carousel-avatar {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+      border: 2px solid rgba(181, 168, 152, 0.4);
+    }
+    .carousel-person-name {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 1.125rem;
+      color: var(--color-anchor);
+      display: block;
+      line-height: 1.2;
+    }
+    .carousel-person-place {
+      font-size: 0.75rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--color-olive);
+      margin-top: 4px;
+      display: block;
+    }
+
+    .carousel-dots {
+      display: flex;
+      gap: 8px;
+      justify-content: center;
+      margin-top: var(--space-6);
+    }
+    @media (min-width: 1024px) { .carousel-dots { display: none; } }
+    .carousel-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: rgba(74, 82, 64, 0.25);
+      border: 0;
+      padding: 0;
+      cursor: pointer;
+      transition: background 300ms;
+    }
+    .carousel-dot.is-active { background: var(--color-olive); width: 24px; border-radius: 999px; }
+
+    /* === About === */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-8);
+      align-items: center;
+    }
+    @media (min-width: 768px) {
+      .about-grid {
+        grid-template-columns: 60% 40%;
+        gap: var(--space-12);
+      }
+    }
+    .about-img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 8px;
+      display: block;
+    }
+    @media (min-width: 768px) {
+      .about-img { aspect-ratio: 4 / 5; }
+    }
+    .about-img-wrap { opacity: 0; transform: translateX(-40px); transition: opacity 0.7s var(--ease-out-quart), transform 0.7s var(--ease-out-quart); }
+    .about-grid.is-visible .about-img-wrap { opacity: 1; transform: translateX(0); }
+    #about { padding-bottom: clamp(8rem, 14vw + 2rem, 14rem); }
+
+    /* === CTA glass card === */
+    .cta-section {
+      position: relative;
+      min-height: 600px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: -120px;
+      padding-top: clamp(8rem, 18vh, 14rem);
+      padding-bottom: clamp(8rem, 15vh, 12rem);
+      padding-inline: var(--gutter);
+    }
+    .cta-bg {
+      position: absolute;
+      inset: -10% 0 -15% 0;
+      z-index: 0;
+      overflow: hidden;
+    }
+    .cta-bg img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 120%;
+      object-fit: cover;
+      object-position: center 90%;
+      will-change: transform;
+    }
+    .cta-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(20, 22, 30, 0.55);
+      z-index: 1;
+    }
+
+    .glass-card {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 560px;
+      padding: clamp(2rem, 4vw + 0.5rem, 3rem);
+      background: var(--color-navy);
+      border-radius: 20px;
+      box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.04);
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.7s var(--ease-out-quart), transform 0.7s var(--ease-out-quart);
+    }
+    .glass-card.is-visible { opacity: 1; transform: translateY(0); }
+
+    .glass-headline {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-weight: 500;
+      font-size: clamp(1.75rem, 3vw + 0.5rem, 2.5rem);
+      line-height: 1.1;
+      color: #ffffff;
+      letter-spacing: -0.01em;
+      margin: 0 0 var(--space-3);
+    }
+    .glass-sub {
+      font-size: var(--text-body);
+      line-height: 1.5;
+      color: rgba(255, 255, 255, 0.7);
+      margin: 0 0 var(--space-6);
+    }
+
+    .glass-field { margin-bottom: var(--space-4); }
+    .glass-label {
+      display: block;
+      font-family: 'Switzer', sans-serif;
+      font-weight: 500;
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.75);
+      margin-bottom: 8px;
+    }
+    .glass-input,
+    .glass-textarea,
+    .glass-select {
+      width: 100%;
+      padding: 12px 14px;
+      background-color: transparent;
+      background-image: linear-gradient(#181F35, #181F35);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      border-radius: 10px;
+      font-family: 'Switzer', sans-serif;
+      font-size: var(--text-body);
+      line-height: 1.4;
+      transition: border-color 200ms, background-image 200ms;
+      -webkit-appearance: none;
+      appearance: none;
+    }
+    .glass-select {
+      background-image:
+        url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'><path d='M1 1.5L6 6.5L11 1.5' stroke='white' stroke-width='1.5' fill='none' stroke-linecap='round'/></svg>"),
+        linear-gradient(#181F35, #181F35);
+      background-repeat: no-repeat, no-repeat;
+      background-position: right 14px center, center;
+      background-size: 12px 8px, 100% 100%;
+      padding-right: 38px;
+    }
+    .glass-select option { color: var(--color-anchor); background: var(--color-base); }
+    .glass-textarea { resize: vertical; min-height: 92px; }
+    .glass-input::placeholder,
+    .glass-textarea::placeholder { color: rgba(255, 255, 255, 0.35); }
+    .glass-input:focus,
+    .glass-textarea:focus {
+      outline: none;
+      border-color: rgba(255, 255, 255, 0.4);
+      background-image: linear-gradient(#283254, #283254);
+    }
+    .glass-select:focus {
+      outline: none;
+      border-color: rgba(255, 255, 255, 0.4);
+      background-image:
+        url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'><path d='M1 1.5L6 6.5L11 1.5' stroke='white' stroke-width='1.5' fill='none' stroke-linecap='round'/></svg>"),
+        linear-gradient(#283254, #283254);
+    }
+    .glass-input:-webkit-autofill,
+    .glass-input:-webkit-autofill:hover,
+    .glass-input:-webkit-autofill:focus,
+    .glass-input:-webkit-autofill:active,
+    .glass-textarea:-webkit-autofill,
+    .glass-select:-webkit-autofill {
+      -webkit-text-fill-color: #ffffff !important;
+      -webkit-box-shadow: 0 0 0 1000px #181F35 inset !important;
+      box-shadow: 0 0 0 1000px #181F35 inset !important;
+      caret-color: #ffffff;
+      transition: background-color 9999s ease-in-out 0s;
+      border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    }
+    .glass-input[aria-invalid="true"],
+    .glass-textarea[aria-invalid="true"],
+    .glass-select[aria-invalid="true"] {
+      border-color: #c96a6a;
+    }
+
+    .glass-submit {
+      width: 100%;
+      background: var(--color-olive);
+      color: #ffffff;
+      border: 0;
+      border-radius: 10px;
+      padding: 14px;
+      font-family: 'Switzer', sans-serif;
+      font-weight: 600;
+      font-size: var(--text-body);
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      transition: filter 150ms var(--ease-out-quart), transform 150ms var(--ease-out-quart);
+      margin-top: var(--space-4);
+      min-height: 44px;
+    }
+    .glass-submit:hover { filter: brightness(1.1); }
+    .glass-callback {
+      text-align: center;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 44px;
+      margin-top: var(--space-4);
+      font-size: 0.875rem;
+      color: rgba(255, 255, 255, 0.7);
+      text-decoration: none;
+    }
+    .glass-callback:hover { color: #ffffff; }
+    .glass-status {
+      margin-top: var(--space-4);
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-size: 0.875rem;
+      line-height: 1.4;
+    }
+    .glass-status[data-state="error"] {
+      background: rgba(201, 106, 106, 0.10);
+      border: 1px solid rgba(201, 106, 106, 0.40);
+      color: #f4d4d4;
+    }
+    .glass-status[data-state="success"] {
+      background: rgba(74, 82, 64, 0.20);
+      border: 1px solid rgba(74, 82, 64, 0.55);
+      color: #ffffff;
+    }
+    .glass-status[hidden] { display: none; }
+
+    section[id], main, h1[id], h2[id] { scroll-margin-top: 80px; }
+
+    /* === Brand logo === */
+    .site-logo {
+      display: block;
+      width: auto;
+      object-fit: contain;
+    }
+    .site-logo--nav    { height: 56px; }
+    .site-logo--mobile { height: 64px; }
+    .site-logo--footer { height: 72px; }
+    @media (min-width: 768px) {
+      .site-logo--nav { height: 60px; }
+    }
+
+    /* === Generic fade-in reveal === */
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s var(--ease-out-quart), transform 0.7s var(--ease-out-quart); }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+
+    /* === Text appear on scroll === */
+    [data-text-appear] .word {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(0.45em);
+      filter: blur(6px);
+      transition:
+        opacity 0.6s var(--ease-out-quint),
+        transform 0.6s var(--ease-out-quint),
+        filter 0.6s var(--ease-out-quint);
+      transition-delay: calc(var(--appear-base, 0ms) + var(--i, 0) * 50ms);
+      will-change: opacity, transform, filter;
+    }
+    [data-text-appear].is-revealed .word {
+      opacity: 1;
+      transform: translateY(0);
+      filter: blur(0);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      [data-text-appear] .word {
+        opacity: 1;
+        transform: none;
+        filter: none;
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header id="site-nav" class="fixed top-0 left-0 w-full z-40" data-state="transparent">
+    <div class="container-page flex items-center justify-between px-[var(--gutter)] py-4 md:py-5">
+      <a href="#" class="nav-brand inline-flex items-center" data-scroll-top aria-label="2 Tone Autocare & Detailing — home">
+        <img src="assets/images/logo.png" alt="2 Tone Autocare &amp; Detailing" class="site-logo site-logo--nav" width="160" height="160">
+      </a>
+
+      <nav aria-label="Primary" class="hidden lg:flex items-center gap-10">
+        <a href="#" class="action-text text-cream/80 hover:text-cream nav-link transition-colors" data-scroll-top>Home</a>
+        <a href="#services" class="action-text text-cream/80 hover:text-cream nav-link transition-colors">Services</a>
+        <a href="#contact" class="action-text text-cream/80 hover:text-cream nav-link transition-colors">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-6">
+        <a href="tel:+16475550188" class="hidden lg:inline phone-link on-dark nav-phone">(647) 555-0188</a>
+        <a href="#contact" class="btn-olive action-text">Book a Detail</a>
+        <button id="mobile-menu-toggle" class="lg:hidden inline-flex items-center justify-center min-h-[44px] min-w-[44px] -mr-2 text-2xl text-cream nav-hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">≡</button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-menu" class="fixed inset-0 z-50 bg-cream translate-x-full transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] lg:hidden" aria-hidden="true">
+    <div class="container-page flex flex-col h-full px-[var(--gutter)] py-8">
+      <div class="flex items-center justify-between mb-12">
+        <img src="assets/images/logo.png" alt="2 Tone Autocare &amp; Detailing" class="site-logo site-logo--mobile" width="160" height="160">
+        <button id="mobile-menu-close" class="inline-flex items-center justify-center min-h-[44px] min-w-[44px] -mr-2 text-2xl text-anchor" aria-label="Close menu">×</button>
+      </div>
+      <nav aria-label="Mobile" class="flex flex-col gap-6 mb-auto">
+        <a href="#" class="font-display font-medium text-[2rem] text-anchor" data-scroll-top>Home</a>
+        <a href="#services" class="font-display font-medium text-[2rem] text-anchor">Services</a>
+        <a href="#contact" class="font-display font-medium text-[2rem] text-anchor">Contact</a>
+      </nav>
+      <a href="tel:+16475550188" class="action-text text-olive mt-8">(647) 555-0188</a>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- 02 — Hero (parallax + load entrance) -->
+    <section id="hero" class="hero sec-hero" aria-labelledby="hero-heading">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="assets/images/hero%20section%20background%20image%20NEW.jpg" alt="" loading="eager" data-hero-bg />
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="hero-content w-full">
+        <div class="max-w-[640px]">
+          <span class="label-caps label-caps-hero on-dark block mb-6 hero-animate d-1">Premium mobile detailing · GTA</span>
+          <h1 id="hero-heading" class="display-xl text-cream mb-6 hero-animate d-1">The standard your vehicle deserves.</h1>
+          <p class="body-base text-cream/85 mb-8 max-w-[480px] hero-animate d-2">Premium mobile auto detailing brought directly to your driveway. Same dedicated technician, every visit.</p>
+          <div class="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6 hero-animate d-3">
+            <a href="#contact" class="btn-olive action-text text-center sm:text-left">Book a Detail</a>
+            <a href="tel:+16475550188" class="phone-link on-dark inline-flex items-center min-h-[44px]">Or call (647) 555-0188</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 — Services (parallax, 6 items) -->
+    <section id="services" class="services-parallax" aria-labelledby="services-heading">
+      <div class="services-intro reveal">
+        <span class="label-caps label-caps-section block mb-3">What we do</span>
+        <h2 id="services-heading" class="display-l text-anchor">Six things we do well.</h2>
+      </div>
+
+      <div class="service-block" data-parallax-block>
+        <div class="service-block-inner">
+          <div class="service-text" data-parallax-text>
+            <span class="service-num">01 — Service</span>
+            <h3 class="service-name">Exterior Detail</h3>
+            <p class="service-desc">Hand wash, clay bar, iron decontamination, and hand-applied wax — every panel finished by hand, never machine-rushed.</p>
+          </div>
+          <div class="service-image" data-parallax-image>
+            <img src="assets/images/service-exterior-wash.webp" alt="Exterior hand wash on a dark vehicle" loading="lazy" />
+          </div>
+        </div>
+      </div>
+
+      <div class="service-block reverse" data-parallax-block>
+        <div class="service-block-inner">
+          <div class="service-text" data-parallax-text>
+            <span class="service-num">02 — Service</span>
+            <h3 class="service-name">Interior Detail</h3>
+            <p class="service-desc">Deep vacuum, steam-clean every crevice, condition the leather, and eliminate odours at the source. Your cabin, reset.</p>
+          </div>
+          <div class="service-image" data-parallax-image>
+            <img src="assets/images/service-vacuum.webp" alt="Interior vacuum and detail" loading="lazy" />
+          </div>
+        </div>
+      </div>
+
+      <div class="service-block" data-parallax-block>
+        <div class="service-block-inner">
+          <div class="service-text" data-parallax-text>
+            <span class="service-num">03 — Service</span>
+            <h3 class="service-name">Paint Correction</h3>
+            <p class="service-desc">Multi-stage machine polish that removes swirl marks, light scratches, and water spots — restoring a true mirror finish.</p>
+          </div>
+          <div class="service-image" data-parallax-image>
+            <img src="assets/images/service-exterior-wash-2.webp" alt="Paint correction in progress" loading="lazy" />
+          </div>
+        </div>
+      </div>
+
+      <div class="service-block reverse" data-parallax-block>
+        <div class="service-block-inner">
+          <div class="service-text" data-parallax-text>
+            <span class="service-num">04 — Service</span>
+            <h3 class="service-name">Ceramic Coating</h3>
+            <p class="service-desc">Professional-grade nano-ceramic protection lasting two to five years. Hydrophobic, UV-stable, and easier to maintain.</p>
+          </div>
+          <div class="service-image" data-parallax-image>
+            <img src="assets/images/service-hand-wash.webp" alt="Glossy paint after ceramic coating" loading="lazy" />
+          </div>
+        </div>
+      </div>
+
+      <div class="service-block" data-parallax-block>
+        <div class="service-block-inner">
+          <div class="service-text" data-parallax-text>
+            <span class="service-num">05 — Service</span>
+            <h3 class="service-name">Full Detail Package</h3>
+            <p class="service-desc">Interior, exterior, and paint enhancement in one session — the complete reset that makes your car feel new again.</p>
+          </div>
+          <div class="service-image" data-parallax-image>
+            <img src="assets/images/service-exterior-wash.webp" alt="Full detail package finish" loading="lazy" />
+          </div>
+        </div>
+      </div>
+
+      <div class="service-block reverse" data-parallax-block>
+        <div class="service-block-inner">
+          <div class="service-text" data-parallax-text>
+            <span class="service-num">06 — Service</span>
+            <h3 class="service-name">Maintenance Plan</h3>
+            <p class="service-desc">A standing schedule at a reduced rate — monthly visits to keep your vehicle show-ready, year-round, no thinking required.</p>
+          </div>
+          <div class="service-image" data-parallax-image>
+            <img src="assets/images/service-hand-wash.webp" alt="Detailer at work on a luxury vehicle" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 — Portfolio (Real Results) -->
+    <section id="portfolio" class="sec-standard sec-tinted" aria-labelledby="portfolio-heading">
+      <div class="portfolio">
+        <div class="portfolio-header reveal">
+          <span class="label-caps label-caps-section block mb-3">Real results</span>
+          <h2 id="portfolio-heading" class="display-l text-anchor mb-3">The work speaks for itself.</h2>
+          <p class="body-base text-anchor/75">Drag the slider on each card. Real cars, real before and after.</p>
+        </div>
+
+        <div class="portfolio-grid">
+          <div class="portfolio-card portfolio-reveal" data-ba-slider data-ba-axis="horizontal" data-initial="50" aria-label="Paint correction before and after comparison">
+            <img class="ba-img ba-after" src="assets/images/after-20.webp" alt="Mercedes-AMG S-Class after paint correction" loading="lazy" />
+            <div class="ba-before-wrap" data-ba-before>
+              <img class="ba-img" src="assets/images/before-20.webp" alt="Mercedes-AMG S-Class before paint correction" loading="lazy" />
+            </div>
+            <span class="ba-pill before">Before</span>
+            <span class="ba-pill after">After</span>
+            <span class="portfolio-label">Paint Correction</span>
+            <div class="ba-divider" data-ba-divider>
+              <button type="button" class="ba-handle-btn" data-ba-handle aria-label="Drag to compare before and after">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </button>
+            </div>
+          </div>
+          <div class="portfolio-card portfolio-reveal" data-ba-slider data-ba-axis="horizontal" data-initial="50" aria-label="Exterior detail before and after comparison">
+            <img class="ba-img ba-after" src="assets/images/after-21.webp" alt="Tesla Model Y after exterior detail" loading="lazy" />
+            <div class="ba-before-wrap" data-ba-before>
+              <img class="ba-img" src="assets/images/before-21.webp" alt="Tesla Model Y before exterior detail" loading="lazy" />
+            </div>
+            <span class="ba-pill before">Before</span>
+            <span class="ba-pill after">After</span>
+            <span class="portfolio-label">Exterior Detail</span>
+            <div class="ba-divider" data-ba-divider>
+              <button type="button" class="ba-handle-btn" data-ba-handle aria-label="Drag to compare before and after">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </button>
+            </div>
+          </div>
+          <div class="portfolio-card portfolio-reveal" data-ba-slider data-ba-axis="horizontal" data-initial="50" aria-label="Engine bay detail before and after comparison">
+            <img class="ba-img ba-after" src="assets/images/psycho-detailing-after-2.webp" alt="BMW M engine bay after detailing" loading="lazy" />
+            <div class="ba-before-wrap" data-ba-before>
+              <img class="ba-img" src="assets/images/psycho-detailing-before-2.webp" alt="BMW M engine bay before detailing" loading="lazy" />
+            </div>
+            <span class="ba-pill before">Before</span>
+            <span class="ba-pill after">After</span>
+            <span class="portfolio-badge">Real job</span>
+            <span class="portfolio-label">Engine Bay Detail</span>
+            <div class="ba-divider" data-ba-divider>
+              <button type="button" class="ba-handle-btn" data-ba-handle aria-label="Drag to compare before and after">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 — How it works -->
+    <section id="how-it-works" class="sec-standard" aria-labelledby="hiw-heading">
+      <div class="container-page">
+        <span class="label-caps label-caps-section block mb-3">How it works</span>
+        <h2 id="hiw-heading" class="display-l text-anchor mb-10 lg:mb-16" data-text-appear>Three steps. Zero hassle.</h2>
+
+        <div class="hiw-step" data-text-appear-group data-step-index="0">
+          <span class="step-num">01</span>
+          <div class="step-text">
+            <span class="step-num-desktop">01</span>
+            <h3 class="display-m text-anchor mb-2" data-text-appear data-appear-base="0">Book online.</h3>
+            <p class="body-base body-sm text-anchor/75" data-text-appear data-appear-base="80">Tell us your vehicle, the service you want, and a preferred date. We confirm within two hours — no callbacks, no quote games.</p>
+          </div>
+          <img class="step-img reveal" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1400&amp;auto=format&amp;fit=crop&amp;q=80" alt="Booking a mobile detail on a phone" loading="lazy" />
+          <!-- STOCK: replace with client asset -->
+        </div>
+
+        <div class="hiw-step" data-text-appear-group data-step-index="1">
+          <span class="step-num">02</span>
+          <div class="step-text">
+            <span class="step-num-desktop">02</span>
+            <h3 class="display-m text-anchor mb-2" data-text-appear data-appear-base="100">We come to you.</h3>
+            <p class="body-base body-sm text-anchor/75" data-text-appear data-appear-base="180">Our detailer arrives fully equipped — water, power, products — at your home or office anywhere in the GTA. You don&rsquo;t need to lift a finger.</p>
+          </div>
+          <img class="step-img reveal" src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=1400&amp;auto=format&amp;fit=crop&amp;q=80" alt="Mobile detailer arrived at a residential driveway" loading="lazy" />
+          <!-- STOCK: replace with client asset -->
+        </div>
+
+        <div class="hiw-step" data-text-appear-group data-step-index="2">
+          <span class="step-num">03</span>
+          <div class="step-text">
+            <span class="step-num-desktop">03</span>
+            <h3 class="display-m text-anchor mb-2" data-text-appear data-appear-base="200">Drive away impressed.</h3>
+            <p class="body-base body-sm text-anchor/75" data-text-appear data-appear-base="280">Walk around, inspect every panel, every surface. If it isn&rsquo;t right, we don&rsquo;t leave. That&rsquo;s the standard, every time.</p>
+          </div>
+          <img class="step-img reveal" src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=1400&amp;auto=format&amp;fit=crop&amp;q=80" alt="Mirror-finish vehicle after a full detail" loading="lazy" />
+          <!-- STOCK: replace with client asset -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 — Testimonials (feature carousel) -->
+    <section id="testimonials" class="testimonials-section" aria-labelledby="testimonials-heading">
+      <div class="testimonials-wrap">
+        <div class="testimonials-header reveal">
+          <span class="label-caps label-caps-section block mb-3">What clients say</span>
+          <h2 id="testimonials-heading" class="display-l text-anchor">From vehicles across the GTA.</h2>
+        </div>
+
+        <div class="carousel" id="testimonial-carousel">
+          <div class="carousel-chips" role="tablist" aria-label="Select testimonial">
+            <button class="carousel-chip is-active" data-index="0" role="tab" aria-selected="true">
+              <span class="chip-name">Marcus T.</span>
+              <span class="chip-place">North York</span>
+            </button>
+            <button class="carousel-chip" data-index="1" role="tab" aria-selected="false">
+              <span class="chip-name">Priya S.</span>
+              <span class="chip-place">Mississauga</span>
+            </button>
+            <button class="carousel-chip" data-index="2" role="tab" aria-selected="false">
+              <span class="chip-name">Daniel R.</span>
+              <span class="chip-place">Scarborough</span>
+            </button>
+          </div>
+
+          <div>
+            <div class="carousel-stage">
+              <article class="carousel-card" data-index="0" data-status="active">
+                <div class="carousel-stars" aria-label="5 out of 5 stars"><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span></div>
+                <blockquote class="carousel-quote m-0">&ldquo;Booked 2 Tone for my M4 the week before a car show. The paint correction was flawless — strangers asked who did the work. Worth every penny.&rdquo;</blockquote>
+                <div class="carousel-person">
+                  <img class="carousel-avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&amp;auto=format&amp;fit=crop&amp;q=80" alt="Marcus T." loading="lazy" />
+                  <!-- SWAP: avatar-marcus.jpg -->
+                  <div>
+                    <cite class="carousel-person-name not-italic">Marcus T.</cite>
+                    <span class="carousel-person-place">North York</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="carousel-card" data-index="1" data-status="next">
+                <div class="carousel-stars" aria-label="5 out of 5 stars"><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span></div>
+                <blockquote class="carousel-quote m-0">&ldquo;Showed up on time, worked quietly in my driveway, and left my SUV looking better than the day I bought it. Already booked them for next month.&rdquo;</blockquote>
+                <div class="carousel-person">
+                  <img class="carousel-avatar" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&amp;auto=format&amp;fit=crop&amp;q=80" alt="Priya S." loading="lazy" />
+                  <!-- SWAP: avatar-priya.jpg -->
+                  <div>
+                    <cite class="carousel-person-name not-italic">Priya S.</cite>
+                    <span class="carousel-person-place">Mississauga</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="carousel-card" data-index="2" data-status="prev">
+                <div class="carousel-stars" aria-label="5 out of 5 stars"><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span></div>
+                <blockquote class="carousel-quote m-0">&ldquo;The ceramic coating is holding up beautifully eight months later. Beads water like new and the gloss hasn&rsquo;t faded. Worth it for the protection alone.&rdquo;</blockquote>
+                <div class="carousel-person">
+                  <img class="carousel-avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&amp;auto=format&amp;fit=crop&amp;q=80" alt="Daniel R." loading="lazy" />
+                  <!-- SWAP: avatar-daniel.jpg -->
+                  <div>
+                    <cite class="carousel-person-name not-italic">Daniel R.</cite>
+                    <span class="carousel-person-place">Scarborough</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="carousel-dots" role="tablist" aria-label="Testimonial navigation (mobile)">
+              <button class="carousel-dot is-active" data-index="0" aria-label="Testimonial 1"></button>
+              <button class="carousel-dot" data-index="1" aria-label="Testimonial 2"></button>
+              <button class="carousel-dot" data-index="2" aria-label="Testimonial 3"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 — About (split reveal) -->
+    <section id="about" class="sec-standard sec-tinted" aria-labelledby="about-heading">
+      <div class="container-page about-grid">
+        <div class="about-img-wrap">
+          <img class="about-img" src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=1400&amp;auto=format&amp;fit=crop&amp;q=80" alt="Detailer working on a luxury vehicle" loading="lazy" />
+          <!-- SWAP: about.jpg -->
+        </div>
+        <div class="about-text">
+          <span class="label-caps label-caps-section block mb-3" data-text-appear data-appear-base="0">About</span>
+          <h2 id="about-heading" class="display-l text-anchor mb-6" data-text-appear data-appear-base="100">Built on precision.</h2>
+          <p class="body-base text-anchor/75 mb-8" data-text-appear data-appear-base="200">2 Tone Autocare &amp; Detailing is mobile-only and GTA-grown. We work in small, dedicated teams — your vehicle gets the same hands every visit. Every technician is fully insured, deeply trained, and quietly thorough. We don&rsquo;t subcontract, and we don&rsquo;t rush.</p>
+          <span class="display-stat text-anchor block mb-2" data-text-appear data-appear-base="300">500+ vehicles</span>
+          <span class="label-caps label-caps-section" data-text-appear data-appear-base="380">Detailed across the GTA</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 — CTA (glass card) -->
+    <section id="contact" class="cta-section" aria-labelledby="cta-heading">
+      <div class="cta-bg" aria-hidden="true">
+        <img src="assets/images/hero-bg.webp" alt="" loading="lazy" data-cta-bg />
+      </div>
+      <div class="cta-overlay" aria-hidden="true"></div>
+
+      <form class="glass-card" action="#" method="post" aria-labelledby="cta-heading" data-cta-card novalidate>
+        <h2 id="cta-heading" class="glass-headline">Let us take this off your list.</h2>
+        <p class="glass-sub">Tell us about your vehicle. We&rsquo;ll confirm within two hours.</p>
+
+        <div class="glass-field">
+          <label class="glass-label" for="cta-name">Full Name</label>
+          <input class="glass-input" id="cta-name" type="text" name="tta-fullname" placeholder="Your name" autocomplete="off" required>
+        </div>
+        <div class="glass-field">
+          <label class="glass-label" for="cta-email">Email</label>
+          <input class="glass-input" id="cta-email" type="text" inputmode="email" name="tta-emailaddr" placeholder="you@example.com" autocomplete="off" required>
+        </div>
+        <div class="glass-field">
+          <label class="glass-label" for="cta-phone">Phone</label>
+          <input class="glass-input" id="cta-phone" type="text" inputmode="tel" name="tta-phonenum" placeholder="(647) 555-0188" autocomplete="off">
+        </div>
+        <div class="glass-field">
+          <label class="glass-label" for="cta-service">Service</label>
+          <select class="glass-select" id="cta-service" name="service" required>
+            <option value="" disabled selected>Select a service</option>
+            <option value="exterior">Exterior Detail</option>
+            <option value="interior">Interior Detail</option>
+            <option value="paint">Paint Correction</option>
+            <option value="ceramic">Ceramic Coating</option>
+            <option value="full">Full Detail Package</option>
+            <option value="maintenance">Maintenance Plan</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="glass-field">
+          <label class="glass-label" for="cta-message">Anything we should know?</label>
+          <textarea class="glass-textarea" id="cta-message" name="message" rows="3" placeholder="Vehicle make/model, parking access, pets nearby"></textarea>
+        </div>
+
+        <button class="glass-submit" type="submit">Book a Detail →</button>
+        <a href="tel:+16475550188" class="glass-callback">Or call (647) 555-0188</a>
+
+        <div class="glass-status" data-form-status role="status" aria-live="polite" hidden></div>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="sec-navy py-12 md:py-16 px-[var(--gutter)]">
+    <div class="container-page">
+      <div class="md:flex md:items-end md:justify-between gap-8">
+        <div>
+          <img src="assets/images/logo.png" alt="2 Tone Autocare &amp; Detailing" class="site-logo site-logo--footer mb-3" width="160" height="160">
+          <p class="body-sm text-cream/60">Premium Mobile Detailing · Greater Toronto Area</p>
+        </div>
+        <div class="mt-6 md:mt-0">
+          <a href="tel:+16475550188" class="block body-sm text-cream/60 hover:text-cream mb-2 transition-colors inline-flex items-center min-h-[44px]">(647) 555-0188</a>
+          <a href="mailto:hello@2toneautocare.ca" class="block body-sm text-cream/60 hover:text-cream mb-2 transition-colors inline-flex items-center min-h-[44px]">hello@2toneautocare.ca</a>
+          <nav aria-label="Footer" class="flex gap-4 text-cream/60 body-sm">
+            <a href="#" class="hover:text-cream transition-colors" data-scroll-top>Home</a>
+            <span aria-hidden="true">·</span>
+            <a href="#services" class="hover:text-cream transition-colors">Services</a>
+            <span aria-hidden="true">·</span>
+            <a href="#contact" class="hover:text-cream transition-colors">Contact</a>
+          </nav>
+        </div>
+      </div>
+      <div class="mt-12 pt-6 border-t border-cream/10 text-cream/55 text-[0.6875rem]">
+        © 2026 2 Tone Autocare &amp; Detailing
+      </div>
+    </div>
+  </footer>
+
+  <style>.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}</style>
+
+<script>
+  (function () {
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const hasGSAP = typeof window.gsap !== 'undefined';
+    const hasScrollTrigger = hasGSAP && typeof window.ScrollTrigger !== 'undefined';
+    const hasLenis = typeof window.Lenis !== 'undefined';
+
+    if (hasScrollTrigger) { gsap.registerPlugin(ScrollTrigger); }
+
+    // ---- Lenis smooth scroll ----
+    let lenis = null;
+    if (hasLenis && hasGSAP && !reducedMotion) {
+      lenis = new Lenis({ duration: 1.1, smoothWheel: true });
+      lenis.on('scroll', () => { if (hasScrollTrigger) ScrollTrigger.update(); });
+      gsap.ticker.add((t) => lenis.raf(t * 1000));
+      gsap.ticker.lagSmoothing(0);
+    }
+
+    // ---- Nav: transparent → frosted at 80px ----
+    (function () {
+      const nav = document.getElementById('site-nav');
+      if (!nav) return;
+      function update() {
+        nav.setAttribute('data-state', window.scrollY > 80 ? 'opaque' : 'transparent');
+      }
+      let ticking = false;
+      window.addEventListener('scroll', () => {
+        if (!ticking) {
+          requestAnimationFrame(() => { update(); ticking = false; });
+          ticking = true;
+        }
+      }, { passive: true });
+      update();
+    })();
+
+    // ---- Hero: load entrance + 0.4x background parallax ----
+    (function () {
+      const hero = document.getElementById('hero');
+      if (!hero) return;
+      requestAnimationFrame(() => hero.classList.add('hero-ready'));
+
+      if (!hasScrollTrigger || reducedMotion) return;
+      const bg = hero.querySelector('[data-hero-bg]');
+      if (!bg) return;
+
+      gsap.to(bg, {
+        yPercent: 40,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: hero,
+          start: 'top top',
+          end: 'bottom top',
+          scrub: true,
+        },
+      });
+    })();
+
+    // ---- Services parallax (desktop ≥768px) / mobile fade-up (<768px) ----
+    (function () {
+      const blocks = document.querySelectorAll('[data-parallax-block]');
+      if (!blocks.length) return;
+
+      const mqlDesktop = window.matchMedia('(min-width: 768px)');
+      let parallaxTweens = [];
+      let mobileObserver = null;
+
+      function teardown() {
+        parallaxTweens.forEach((tw) => {
+          if (tw && tw.scrollTrigger) tw.scrollTrigger.kill();
+          if (tw && tw.kill) tw.kill();
+        });
+        parallaxTweens = [];
+        if (mobileObserver) {
+          mobileObserver.disconnect();
+          mobileObserver = null;
+        }
+        blocks.forEach((block) => {
+          block.classList.remove('mobile-reveal', 'is-visible');
+          const text = block.querySelector('[data-parallax-text]');
+          const imageWrap = block.querySelector('[data-parallax-image]');
+          if (hasGSAP) {
+            if (text) gsap.set(text, { clearProps: 'all' });
+            if (imageWrap) gsap.set(imageWrap, { clearProps: 'all' });
+          }
+        });
+      }
+
+      function setupDesktopParallax() {
+        if (!hasScrollTrigger || reducedMotion) return;
+        blocks.forEach((block) => {
+          const text = block.querySelector('[data-parallax-text]');
+          const imageWrap = block.querySelector('[data-parallax-image]');
+          if (!text || !imageWrap) return;
+
+          parallaxTweens.push(gsap.fromTo(
+            imageWrap,
+            { clipPath: 'inset(0 100% 0 0)', yPercent: -12, opacity: 0.3 },
+            {
+              clipPath: 'inset(0 0% 0 0)',
+              yPercent: 12,
+              opacity: 1,
+              ease: 'none',
+              scrollTrigger: {
+                trigger: block,
+                start: 'top 90%',
+                end: 'center center',
+                scrub: 0.21,
+              },
+            }
+          ));
+
+          parallaxTweens.push(gsap.fromTo(
+            text,
+            { yPercent: -20 },
+            {
+              yPercent: 20,
+              ease: 'none',
+              scrollTrigger: {
+                trigger: block,
+                start: 'top bottom',
+                end: 'bottom top',
+                scrub: 0.6,
+              },
+            }
+          ));
+        });
+      }
+
+      function setupMobileReveal() {
+        if (reducedMotion || typeof IntersectionObserver === 'undefined') {
+          blocks.forEach((b) => b.classList.add('is-visible'));
+          return;
+        }
+        blocks.forEach((b) => b.classList.add('mobile-reveal'));
+        mobileObserver = new IntersectionObserver((entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              e.target.classList.add('is-visible');
+              mobileObserver.unobserve(e.target);
+            }
+          });
+        }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
+        blocks.forEach((b) => mobileObserver.observe(b));
+      }
+
+      function apply() {
+        teardown();
+        if (mqlDesktop.matches) {
+          setupDesktopParallax();
+        } else {
+          setupMobileReveal();
+        }
+      }
+
+      apply();
+      if (mqlDesktop.addEventListener) {
+        mqlDesktop.addEventListener('change', apply);
+      } else if (mqlDesktop.addListener) {
+        mqlDesktop.addListener(apply);
+      }
+    })();
+
+    // ---- CTA bg parallax + card fade-up on scroll ----
+    (function () {
+      const bg = document.querySelector('[data-cta-bg]');
+      const card = document.querySelector('[data-cta-card]');
+      if (bg && hasScrollTrigger && !reducedMotion) {
+        gsap.to(bg, {
+          yPercent: 8,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: bg.closest('.cta-section'),
+            start: 'top bottom',
+            end: 'bottom top',
+            scrub: true,
+          },
+        });
+      }
+      if (card) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              e.target.classList.add('is-visible');
+              io.unobserve(e.target);
+            }
+          });
+        }, { threshold: 0.2 });
+        io.observe(card);
+      }
+    })();
+
+    // ---- Generic scroll reveal ----
+    (function () {
+      const items = document.querySelectorAll('.reveal');
+      if (!items.length) return;
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            e.target.classList.add('is-visible');
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.2 });
+      items.forEach((el) => io.observe(el));
+    })();
+
+    // ---- Text appear on scroll ----
+    (function () {
+      const targets = document.querySelectorAll('[data-text-appear]');
+      if (!targets.length) return;
+
+      function splitWords(el) {
+        if (el.dataset.split === '1') return;
+        const text = el.textContent;
+        el.textContent = '';
+        const parts = text.split(/(\s+)/);
+        let wi = 0;
+        parts.forEach((part) => {
+          if (part === '') return;
+          if (/^\s+$/.test(part)) {
+            el.appendChild(document.createTextNode(part));
+          } else {
+            const span = document.createElement('span');
+            span.className = 'word';
+            span.style.setProperty('--i', wi++);
+            span.textContent = part;
+            el.appendChild(span);
+          }
+        });
+        const base = el.getAttribute('data-appear-base');
+        if (base) el.style.setProperty('--appear-base', base + 'ms');
+        el.dataset.split = '1';
+      }
+
+      targets.forEach(splitWords);
+
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            e.target.classList.add('is-revealed');
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.15 });
+
+      targets.forEach((el) => io.observe(el));
+    })();
+
+    // ---- Portfolio: before/after sliders ----
+    (function () {
+      const sliders = document.querySelectorAll('[data-ba-slider]');
+      if (!sliders.length) return;
+
+      sliders.forEach((root) => {
+        const before = root.querySelector('[data-ba-before]');
+        const divider = root.querySelector('[data-ba-divider]');
+        const handle = root.querySelector('[data-ba-handle]');
+        if (!before || !divider || !handle) return;
+
+        let pos = parseFloat(root.getAttribute('data-initial') || '50');
+        let dragging = false;
+
+        function setPos(p) {
+          pos = Math.max(0, Math.min(100, p));
+          before.style.clipPath = `polygon(0 0, ${pos}% 0, ${pos}% 100%, 0 100%)`;
+          divider.style.left = `${pos}%`;
+          handle.setAttribute('aria-valuenow', String(Math.round(pos)));
+        }
+
+        handle.setAttribute('role', 'slider');
+        handle.setAttribute('aria-valuemin', '0');
+        handle.setAttribute('aria-valuemax', '100');
+        setPos(pos);
+
+        function pointFromEvent(e) {
+          if (e.touches && e.touches[0]) return e.touches[0].clientX;
+          return e.clientX;
+        }
+
+        function moveTo(clientX) {
+          const rect = root.getBoundingClientRect();
+          setPos(((clientX - rect.left) / rect.width) * 100);
+        }
+
+        function onMouseMove(e) { if (dragging) moveTo(e.clientX); }
+        function onTouchMove(e) {
+          if (!dragging) return;
+          moveTo(e.touches[0].clientX);
+          e.preventDefault();
+        }
+        function endDrag() {
+          dragging = false;
+          document.body.style.cursor = '';
+          document.removeEventListener('mousemove', onMouseMove);
+          document.removeEventListener('mouseup', endDrag);
+          document.removeEventListener('touchmove', onTouchMove);
+          document.removeEventListener('touchend', endDrag);
+          document.removeEventListener('touchcancel', endDrag);
+        }
+        function startDrag(e) {
+          dragging = true;
+          document.body.style.cursor = 'ew-resize';
+          document.addEventListener('mousemove', onMouseMove);
+          document.addEventListener('mouseup', endDrag);
+          document.addEventListener('touchmove', onTouchMove, { passive: false });
+          document.addEventListener('touchend', endDrag);
+          document.addEventListener('touchcancel', endDrag);
+          moveTo(pointFromEvent(e));
+        }
+
+        root.addEventListener('mousedown', (e) => {
+          if (e.button !== 0) return;
+          e.preventDefault();
+          startDrag(e);
+        });
+        handle.addEventListener('touchstart', (e) => { startDrag(e); }, { passive: true });
+
+        handle.addEventListener('keydown', (e) => {
+          if (e.key === 'ArrowLeft') { setPos(pos - 5); e.preventDefault(); }
+          else if (e.key === 'ArrowRight') { setPos(pos + 5); e.preventDefault(); }
+          else if (e.key === 'Home') { setPos(0); e.preventDefault(); }
+          else if (e.key === 'End') { setPos(100); e.preventDefault(); }
+        });
+      });
+    })();
+
+    // ---- Portfolio: stagger reveal on cards ----
+    (function () {
+      const cards = document.querySelectorAll('.portfolio-reveal');
+      if (!cards.length) return;
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            const i = Array.from(cards).indexOf(e.target);
+            setTimeout(() => e.target.classList.add('is-visible'), i * 100);
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.2 });
+      cards.forEach((el) => io.observe(el));
+    })();
+
+    // ---- About: simultaneous split reveal ----
+    (function () {
+      const grid = document.querySelector('#about .about-grid');
+      if (!grid) return;
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            e.target.classList.add('is-visible');
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.2 });
+      io.observe(grid);
+    })();
+
+    // ---- Testimonials carousel ----
+    (function () {
+      const root = document.getElementById('testimonial-carousel');
+      if (!root) return;
+      const chips = root.querySelectorAll('.carousel-chip');
+      const cards = root.querySelectorAll('.carousel-card');
+      const dots = root.querySelectorAll('.carousel-dot');
+      const total = cards.length;
+      if (!total) return;
+
+      let current = 0;
+      let paused = false;
+      let timer = null;
+      const interval = 5000;
+
+      function render() {
+        chips.forEach((c, i) => {
+          const active = i === current;
+          c.classList.toggle('is-active', active);
+          c.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        dots.forEach((d, i) => d.classList.toggle('is-active', i === current));
+        cards.forEach((card, i) => {
+          const offset = ((i - current) % total + total) % total;
+          let status = 'hidden';
+          if (offset === 0) status = 'active';
+          else if (offset === total - 1) status = 'prev';
+          else if (offset === 1) status = 'next';
+          card.setAttribute('data-status', status);
+        });
+      }
+
+      function go(to) {
+        current = ((to % total) + total) % total;
+        render();
+      }
+
+      function start() {
+        stop();
+        timer = setInterval(() => { if (!paused) go(current + 1); }, interval);
+      }
+      function stop() { if (timer) { clearInterval(timer); timer = null; } }
+
+      chips.forEach((c) => c.addEventListener('click', () => { go(Number(c.dataset.index)); start(); }));
+      dots.forEach((d) => d.addEventListener('click', () => { go(Number(d.dataset.index)); start(); }));
+
+      root.addEventListener('mouseenter', () => { paused = true; });
+      root.addEventListener('mouseleave', () => { paused = false; });
+      document.addEventListener('visibilitychange', () => { paused = document.hidden; });
+
+      render();
+      start();
+    })();
+
+    // ---- Mobile menu (with focus trap) ----
+    (function () {
+      const toggle = document.getElementById('mobile-menu-toggle');
+      const close = document.getElementById('mobile-menu-close');
+      const sheet = document.getElementById('mobile-menu');
+      if (!toggle || !sheet) return;
+
+      const FOCUSABLE = 'a[href], button:not([disabled]), input:not([disabled]), [tabindex]:not([tabindex="-1"])';
+      let lastFocused = null;
+
+      function getFocusable() {
+        return Array.from(sheet.querySelectorAll(FOCUSABLE)).filter((el) => el.offsetParent !== null);
+      }
+
+      function open() {
+        lastFocused = document.activeElement;
+        sheet.classList.remove('translate-x-full');
+        sheet.setAttribute('aria-hidden', 'false');
+        toggle.setAttribute('aria-expanded', 'true');
+        document.body.style.overflow = 'hidden';
+        if (close) close.focus();
+      }
+      function shut() {
+        sheet.classList.add('translate-x-full');
+        sheet.setAttribute('aria-hidden', 'true');
+        toggle.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+        if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
+      }
+
+      toggle.addEventListener('click', open);
+      if (close) close.addEventListener('click', shut);
+      sheet.querySelectorAll('a').forEach((a) => a.addEventListener('click', shut));
+
+      document.addEventListener('keydown', (e) => {
+        if (sheet.getAttribute('aria-hidden') !== 'false') return;
+        if (e.key === 'Escape') { shut(); return; }
+        if (e.key === 'Tab') {
+          const items = getFocusable();
+          if (!items.length) return;
+          const first = items[0];
+          const last = items[items.length - 1];
+          if (e.shiftKey && document.activeElement === first) { last.focus(); e.preventDefault(); }
+          else if (!e.shiftKey && document.activeElement === last) { first.focus(); e.preventDefault(); }
+        }
+      });
+    })();
+
+    // ---- Form validation (aria-invalid + aria-live status) ----
+    (function () {
+      const form = document.querySelector('[data-cta-card]');
+      if (!form) return;
+      const status = form.querySelector('[data-form-status]');
+      const fields = form.querySelectorAll('input, select, textarea');
+      const emailRx = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+      function clearInvalid(el) { el.removeAttribute('aria-invalid'); }
+      function markInvalid(el)  { el.setAttribute('aria-invalid', 'true'); }
+
+      fields.forEach((el) => {
+        el.addEventListener('input',  () => clearInvalid(el));
+        el.addEventListener('change', () => clearInvalid(el));
+      });
+
+      function setStatus(state, text) {
+        if (!status) return;
+        if (!state) { status.hidden = true; status.removeAttribute('data-state'); status.textContent = ''; return; }
+        status.dataset.state = state;
+        status.textContent = text;
+        status.hidden = false;
+      }
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        let firstInvalid = null;
+        fields.forEach(clearInvalid);
+
+        fields.forEach((el) => {
+          const required = el.hasAttribute('required');
+          const v = (el.value || '').trim();
+          let invalid = false;
+          if (required && !v) invalid = true;
+          if (el.id === 'cta-email' && v && !emailRx.test(v)) invalid = true;
+          if (invalid) {
+            markInvalid(el);
+            if (!firstInvalid) firstInvalid = el;
+          }
+        });
+
+        if (firstInvalid) {
+          setStatus('error', 'Please fill in the highlighted fields so we can confirm your booking.');
+          firstInvalid.focus();
+          return;
+        }
+
+        setStatus('success', 'Thanks — we’ll confirm your booking within two hours.');
+        // SWAP: form-action → wire to Formspree/EmailJS in V1.2
+      });
+    })();
+
+    // ---- Smooth-scroll anchors through Lenis ----
+    if (lenis) {
+      document.querySelectorAll('a[href^="#"]').forEach((link) => {
+        link.addEventListener('click', (e) => {
+          const href = link.getAttribute('href');
+          if (!href) return;
+          if (href === '#' || link.hasAttribute('data-scroll-top')) {
+            e.preventDefault();
+            lenis.scrollTo(0, { duration: 1.2 });
+            return;
+          }
+          const target = document.querySelector(href);
+          if (!target) return;
+          e.preventDefault();
+          lenis.scrollTo(target, { offset: -80, duration: 1.2 });
+        });
+      });
+    } else {
+      document.querySelectorAll('a[data-scroll-top]').forEach((link) => {
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      });
+    }
+
+    // ---- Recompute on resize ----
+    let resizeTimer;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => {
+        if (hasScrollTrigger) ScrollTrigger.refresh();
+      }, 150);
+    });
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node (in case anything ever pulls deps locally)
+node_modules/
+
+# Vercel local linking
+.vercel/
+
+# Local Claude overrides (never commit these)
+.claude.local.md
+
+# Sibling reference project (kept locally, not part of this repo)
+The Cleaning Foundation/
